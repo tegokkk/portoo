@@ -55,15 +55,22 @@ try {
   await page.locator('#home h1').waitFor()
   for (const id of ['certificates','tech','portfolio','about']) assert.equal(await page.locator(`.hero-layer-tab[href="#${id}"]`).count(),1)
 
-  const names = ['ABSENAPEL','CARIMAKAN','POINTER PHOTOBOOTH','DECORMOMENT.BDL']
-  const repos = ['ABSENAPEL','CARIMAKAN','PHOTOBOOTH1','DECORMOMENT.BDL']
+  const names = ['ABSENAPEL','CARIMAKAN','POINTER PHOTOBOOTH','DECORMOMENT.BDL','VENUECONNECT POLINELA','SIM ORMAWA & HMJ']
+  const repos = [
+    'https://github.com/tegokkk/ABSENAPEL',
+    'https://github.com/tegokkk/CARIMAKAN',
+    'https://github.com/tegokkk/PHOTOBOOTH1',
+    'https://github.com/tegokkk/DECORMOMENT.BDL',
+    'https://github.com/tegokkk/venueconnect',
+    'https://github.com/Rezafahmi17/pengelolaan-ormawa-hmj-dan-hima',
+  ]
   let projectGeometry
-  for (let i=0;i<4;i++) {
+  for (let i=0;i<names.length;i++) {
     const picker = page.locator('.project-picker button').nth(i)
     await picker.click()
     assert.equal(await page.locator('.project-deck-copy h3').innerText(), names[i])
     assert.equal(await page.locator('.cd-card[data-top="1"] img').getAttribute('alt'),`Preview ${names[i]}`)
-    assert.equal(await page.locator('.project-links a').last().getAttribute('href'),`https://github.com/tegokkk/${repos[i]}`)
+    assert.equal(await page.locator('.project-links a').last().getAttribute('href'),repos[i])
     const geometry = await page.evaluate(() => {
       const bounds = selector => {
         const rect = document.querySelector(selector).getBoundingClientRect()
@@ -109,8 +116,8 @@ try {
   await section(page,'certificates')
   const gallery=page.locator('[data-slot="picture-rail-gallery"]')
   const cards=gallery.locator('[data-frame]')
-  assert.equal(await cards.count(),10)
-  for(let i=0;i<10;i++) {
+  assert.equal(await cards.count(),11)
+  for(let i=0;i<11;i++) {
     const trigger=cards.nth(i)
     await trigger.focus(); await page.keyboard.press('Enter')
     const pdf=await page.getByRole('link',{name:'Open PDF',exact:true}).getAttribute('href')
@@ -122,7 +129,7 @@ try {
   await cards.first().focus(); await page.keyboard.press('Home'); await page.keyboard.press('ArrowRight')
   assert.equal(await gallery.getAttribute('data-active'),'1','Rail keyboard navigation')
   await page.keyboard.press('End'); await page.keyboard.press('ArrowRight')
-  assert.equal(await gallery.getAttribute('data-active'),'9','Finite certificate rail')
+  assert.equal(await gallery.getAttribute('data-active'),'10','Finite certificate rail')
 
   await section(page,'contact')
   await page.getByRole('button',{name:'Send message',exact:true}).click()

@@ -226,53 +226,53 @@ const projects: Project[] = [
     subtitle: "Interactive Photo Kiosk",
     roleBadge: "Full-Stack Kiosk Engineer",
     impactSummary:
-      "Aplikasi kiosk photobooth berbasis web yang mengotomatisasi sesi foto: pemilihan frame, kamera live, preview, hingga cetak dan unduh via QR.",
-    summary: "Aplikasi kiosk photobooth berbasis web untuk kebutuhan acara dan instalasi interaktif.",
+      "Aplikasi kiosk photobooth berbasis browser dengan live framing overlay, retake per kolom, cetak standar 4R (300 DPI) via Print Bridge, dan cloud share QR bertoken.",
+    summary: "Aplikasi kiosk photobooth berbasis web untuk event, expo, wedding, dan kebutuhan komersial.",
     description:
-      "POINTER PHOTOBOOTH adalah aplikasi web kiosk untuk acara dan instalasi interaktif. Pengunjung dapat memilih template frame, berfoto dengan countdown otomatis, melihat pratinjau hasil, serta mencetak atau mengunduh foto langsung ke ponsel melalui QR code.",
+      "POINTER PHOTOBOOTH adalah aplikasi web photobooth kiosk yang memisahkan antarmuka klien dari layanan API dan penyimpanan. Tamu dapat memilih kategori frame, berpose dengan live framing overlay, mengulang foto pada kolom tertentu saja, menyesuaikan kecerahan/kontras, mencetak format 4R (termasuk strip kembar), serta mengunduh hasil lewat QR code.",
     note: "Membutuhkan izin akses kamera browser untuk mencoba sesi foto.",
     screenshot: "/assets/project-photobooth.png",
-    screenshotSize: { width: 1024, height: 473 },
-    visual: { eyebrow: "Photo kiosk", lines: ["Frame selection", "Camera capture", "Print and share"] },
+    screenshotSize: { width: 1918, height: 886 },
+    visual: { eyebrow: "Photo kiosk", lines: ["Per-slot retake", "4R 300 DPI print", "Tokenized QR share"] },
     features: [
-      "Katalog template frame dengan live preview",
-      "Pengambilan foto dengan countdown timer dan fitur retake",
-      "Komposisi foto dan frame otomatis menggunakan HTML5 Canvas",
-      "Cetak langsung serta unduh file digital via QR code",
-      "Panel kontrol operator untuk pengaturan sesi dan cetak",
+      "Otorisasi sesi operator dengan PIN keypad sentuh dan katalog frame berfilter kategori",
+      "Kamera kiosk dengan live framing overlay, dukungan multi-kamera, dan mirror kamera depan",
+      "Pemeriksaan foto & retake per kolom tanpa menghapus atau mengulang seluruh sesi",
+      "Halaman hasil dua kolom: pengaturan kecerahan/kontras/saturasi serta animasi printer tarik-sobek",
+      "Output cetak tetap 4R (1200×1800 px / 300 DPI), opsi strip kembar, Print Bridge, dan unduh QR bertoken",
     ],
     caseStudy: [
       {
         label: "Problem",
-        value: "Sesi foto booth konvensional di acara sering membutuhkan operator khusus dan proses transfer file foto ke tamu yang memakan waktu.",
+        value: "Photobooth event konvensional sering butuh operator manual untuk mengulang pose tertentu, mengatur layout cetak 4R, dan membagikan file digital ke tamu satu per satu.",
       },
       {
         label: "Solution",
-        value: "Membangun sistem kiosk swalayan (self-service) di browser yang memandu pengunjung dari pemilihan frame foto, timer capture, rendering canvas, hingga pembagian file lewat QR code.",
+        value: "Membangun kiosk web swalayan dengan komposisi HTML5 Canvas di browser, fitur retake spesifik per kolom, raster cetak 4R 300 DPI siap Print Bridge, dan cloud share QR dengan token akses privat.",
       },
       {
         label: "Role",
-        value: "Mengembangkan antarmuka kiosk, manipulasi canvas untuk penggabungan foto & frame, serta integrasi endpoint backend.",
+        value: "Merancang ulang antarmuka kiosk biru elektrik-lime, membangun alur kamera & canvas compositing di Next.js 16, serta backend Express 5 + Prisma + Cloudflare R2/B2.",
       },
       {
         label: "Outcome",
-        value: "Berhasil mengotomatisasi seluruh alur sesi foto di acara, mempercepat pergantian tamu dan mempermudah distribusi hasil foto secara instan.",
+        value: "Mempercepat alur sesi tamu dari pemilihan frame sampai cetak 4R dan distribusi QR instan, tanpa membebani server saat proses penggabungan gambar.",
       },
       {
         label: "Architecture",
-        value: "Manipulasi HTML5 Canvas untuk komposisi frame resolusi tinggi secara client-side, dipadukan dengan Next.js dan backend Express/Prisma untuk manajemen sesi dan link QR.",
+        value: "Frontend Next.js 16 (Turbopack) + React 19 melakukan compositing 300 DPI di klien, terhubung ke backend Express 5, Prisma 5, Neon PostgreSQL, dan object storage Cloudflare R2 / Backblaze B2.",
       },
     ],
-    tech: ["Next.js", "React", "TypeScript", "Express", "Prisma ORM", "PostgreSQL"],
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Express", "Prisma ORM", "PostgreSQL", "Cloudflare R2"],
     challenges: [
-      "Menangani izin kamera browser dan penyesuaian rasio resolusi foto berbagai webcam",
-      "Mengoptimalkan proses rendering canvas agar penggabungan frame foto tetap mulus tanpa lag",
+      "Menjaga koordinat slot frame dan rasio cetak 4R (300 DPI) tetap identik antara pratinjau layar, browser print, dan Print Bridge",
+      "Mengelola state retake parsial per kolom agar foto pada slot lain tetap aman tersimpan di memori browser",
     ],
     learnings: [
-      "Teknik manipulasi image data dan rendering multi-layer di HTML5 Canvas",
-      "Pengelolaan state mesin interaktif untuk alur kiosk self-service",
+      "Komposisi raster beresolusi cetak (1200×1800 px) secara client-side dengan HTML5 Canvas",
+      "Integrasi penyimpanan objek S3-compatible (Cloudflare R2 / B2) dengan akses token privat dan retensi otomatis",
     ],
-    live: "https://photobooth-frontend-three.vercel.app/",
+    live: "https://riri-frontend-three.vercel.app",
     repo: "https://github.com/tegokkk/PHOTOBOOTH1",
   },
   {
@@ -329,6 +329,116 @@ const projects: Project[] = [
     ],
     live: "https://decormoment-bdl.vercel.app/",
     repo: "https://github.com/tegokkk/DECORMOMENT.BDL",
+  },
+  {
+    slug: "venueconnect",
+    name: "VENUECONNECT POLINELA",
+    subtitle: "Campus Facility Booking",
+    roleBadge: "Full-Stack Developer",
+    impactSummary:
+      "Portal reservasi, peminjaman internal, dan penyewaan 15 gedung Politeknik Negeri Lampung dengan proteksi anti-bentrok di level database PostgreSQL.",
+    summary: "Sistem informasi reservasi, peminjaman internal, dan penyewaan gedung kampus Politeknik Negeri Lampung.",
+    description:
+      "VenueConnect Polinela menyatukan layanan peminjaman gedung internal (Mahasiswa, Dosen, Teknisi) dan penyewaan eksternal masyarakat umum dalam satu alur terintegrasi — mulai dari cek kalender real-time, verifikasi berkas Rumah Tangga & pembayaran BLU, serah-terima kunci, hingga ekspor rekap PDF dan Excel.",
+    note: "Aktif di produksi pada domain veneuconnect.web.id (VPS Ubuntu + Nginx + PM2 + SSL).",
+    screenshot: "/assets/project-venueconnect.jpg",
+    screenshotSize: { width: 1024, height: 440 },
+    visual: { eyebrow: "Facility booking", lines: ["15 campus venues", "Anti-overlap GiST", "BLU & key handover"] },
+    features: [
+      "Katalog 15 gedung kampus lengkap dengan kapasitas, fasilitas, tarif resmi BLU, dan kalender FullCalendar real-time",
+      "Pengajuan terpandu untuk 3 jalur: Mahasiswa (gratis + proposal/KTM), Dosen/Teknisi, dan Masyarakat Umum (berbayar BLU)",
+      "Anti-bentrok jadwal di level database menggunakan constraint PostgreSQL EXCLUDE USING gist (btree_gist)",
+      "Multi-role RBAC: Pemohon, Admin Rumah Tangga, Approver, Verifikator Pembayaran BLU, dan Penjaga Gedung",
+      "Serah-terima & pengembalian kunci ruangan, penyimpanan berkas privat, serta analitik & ekspor laporan PDF/Excel (.xlsx)",
+    ],
+    caseStudy: [
+      {
+        label: "Problem",
+        value: "Peminjaman dan penyewaan gedung kampus secara manual rentan jadwal bentrok, alur persetujuan Rumah Tangga–BLU sulit dipantau, dan rekap laporan harus disusun ulang dari arsip terpisah.",
+      },
+      {
+        label: "Solution",
+        value: "Membangun portal reservasi terpusat dengan kalender ketersediaan real-time, kunci anti-bentrok langsung di PostgreSQL (btree_gist), workflow persetujuan multi-peran, serta ekspor rekap PDF dan Excel 3 sheet.",
+      },
+      {
+        label: "Role",
+        value: "Merancang skema database PostgreSQL & Prisma 7, autentikasi Better Auth 1.7, pemisahan Frontend/Backend API Next.js 16, serta deployment produksi di VPS Ubuntu dengan Nginx, PM2, dan SSL.",
+      },
+      {
+        label: "Outcome",
+        value: "Menyatukan peminjaman internal dan sewa eksternal 15 gedung Polinela dalam satu alur transparan dari pengajuan hingga pengembalian kunci.",
+      },
+      {
+        label: "Architecture",
+        value: "Arsitektur terpisah Frontend (:3000) dan Backend API (:3001) berbasis Next.js 16 di balik Nginx reverse proxy, PostgreSQL dengan btree_gist, Better Auth, penyimpanan berkas privat, dan cron job kedaluwarsa booking.",
+      },
+    ],
+    tech: ["Next.js", "React", "Tailwind CSS", "Better Auth", "Prisma ORM", "PostgreSQL", "Nginx"],
+    challenges: [
+      "Mencegah race condition saat dua pemohon memesan gedung dan jam yang sama dengan EXCLUDE USING gist di PostgreSQL",
+      "Memisahkan alur status persetujuan dan hak akses untuk 5 peran berbeda sekaligus menjaga keamanan berkas proposal dan bukti transfer privat",
+    ],
+    learnings: [
+      "Penerapan exclusion constraint (btree_gist) di PostgreSQL untuk integritas jadwal tanpa celah",
+      "Setup produksi full-stack di VPS Ubuntu dengan Nginx reverse proxy, PM2, SSL Let's Encrypt, dan cron backup otomatis",
+    ],
+    live: "https://veneuconnect.web.id/",
+    repo: "https://github.com/tegokkk/venueconnect",
+  },
+  {
+    slug: "sim-ormawa-hmj",
+    name: "SIM ORMAWA & HMJ",
+    subtitle: "Multi-Tenant Student Org Portal",
+    roleBadge: "Co-Creator · HKI #001584450",
+    impactSummary:
+      "Portal manajemen organisasi mahasiswa berbasis Multi-Tenant untuk Politeknik Negeri Lampung (8 jurusan, 43 prodi) — kolaborasi bersama Reza Fahmi dengan hak cipta tercatat HKI No. 001584450.",
+    summary: "Sistem informasi manajemen multi-tenant untuk ORMAWA/UKM, HMJ, dan HIMA Politeknik Negeri Lampung (kolaborasi bersama Reza Fahmi).",
+    description:
+      "SIM ORMAWA & HMJ adalah portal web terpusat berbasis arsitektur Multi-Tenant untuk mengelola kepengurusan, program kerja, proposal kegiatan, anggaran keuangan, realisasi LPJ, dan inventaris organisasi mahasiswa Polinela. Dikembangkan secara kolaboratif bersama Reza Fahmi dan telah tercatat resmi pada HKI Kementerian Hukum RI (No. 001584450, bukti surat tersedia di bagian Certificates).",
+    note: "Proyek kolaborasi bersama Reza Fahmi — bukti pencatatan HKI No. 001584450 dapat dilihat di bagian Certificates.",
+    screenshot: "/assets/project-sim-ormawa.jpg",
+    screenshotSize: { width: 1024, height: 444 },
+    visual: { eyebrow: "Multi-tenant portal", lines: ["Tenant isolation", "HMJ & HIMA workflow", "HKI #001584450"] },
+    features: [
+      "Isolasi data multi-tenant ketat untuk 4 tingkat aktor: Super Admin, ORMAWA/UKM, HMJ induk, dan HIMA prodi",
+      "Workflow verifikasi akun organisasi & review program kerja berjenjang (HIMA → HMJ induk; ORMAWA/HMJ → Super Admin)",
+      "Pengelolaan anggota, periode kepengurusan, proposal PDF privat tervalidasi, pengajuan kebutuhan, dan realisasi LPJ",
+      "Modul keuangan pemasukan/pengeluaran, inventaris alat organisasi, serta komunikasi terarah HMJ–HIMA",
+      "Master 8 jurusan & 43 program studi dilengkapi audit log SHA-256 dan sistem notifikasi aktivitas",
+    ],
+    caseStudy: [
+      {
+        label: "Problem",
+        value: "Administrasi ORMAWA, HMJ, dan HIMA sebelumnya tersebar di dokumen dan spreadsheet terpisah sehingga persetujuan proker lambat, pencatatan keuangan/inventaris tidak sinkron, dan jejak audit sulit ditelusuri.",
+      },
+      {
+        label: "Solution",
+        value: "Membangun satu portal multi-tenant dengan batas kewenangan hierarkis yang ketat — identitas tenant ditentukan dari sesi server dan setiap transaksi lintas tenant tercatat pada audit log SHA-256.",
+      },
+      {
+        label: "Role",
+        value: "Berperan sebagai co-creator bersama Reza Fahmi dalam perancangan arsitektur multi-tenant, pengembangan fitur full-stack, pengujian isolasi tenant, hingga pencatatan HKI Kemenkum RI (No. 001584450).",
+      },
+      {
+        label: "Outcome",
+        value: "Menghasilkan sistem manajemen organisasi kampus terpadu untuk 8 jurusan dan 43 prodi yang lulus uji keamanan lintas tenant dan resmi memperoleh sertifikat pencatatan HKI.",
+      },
+      {
+        label: "Architecture",
+        value: "Monorepo Next.js + React + TypeScript + Tailwind CSS untuk antarmuka 4 dashboard aktor, Express REST API + validasi Zod + Prisma ORM/MySQL dengan tenant guard di level server, serta pengujian Vitest & Playwright.",
+      },
+    ],
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Express", "Prisma ORM", "MySQL"],
+    challenges: [
+      "Memastikan zero data leak antar-tenant (ORMAWA, HMJ, dan HIMA sesama jurusan) melalui server-side tenant guard",
+      "Merancang mesin transisi status persetujuan proker dan proposal yang konsisten dengan jejak audit SHA-256",
+    ],
+    learnings: [
+      "Implementasi arsitektur multi-tenant hierarkis (induk-anak HMJ–HIMA) dan pengujian isolasi akses lintas tenant",
+      "Kolaborasi tim terstruktur dengan dokumentasi teknis lengkap, pengujian E2E Playwright, dan proses pendaftaran HKI perangkat lunak",
+    ],
+    live: "https://sim-ormawa-polinela.vercel.app/",
+    repo: "https://github.com/Rezafahmi17/pengelolaan-ormawa-hmj-dan-hima",
   },
 ]
 
