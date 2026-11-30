@@ -4,6 +4,7 @@ Mahasiswa Manajemen Informatika | Full-Stack Web Developer
 
 tegosaputra02@gmail.com | Bandar Lampung, Indonesia
 
+Portfolio: https://tegosaputra.web.id
 GitHub: https://github.com/tegokkk
 LinkedIn: https://www.linkedin.com/in/tego-saputra-893782383/
 
@@ -21,7 +22,7 @@ D3 Manajemen Informatika, Jurusan Teknologi Informasi | 2024 - Sekarang
 - **Bahasa:** JavaScript, TypeScript, HTML, CSS, SQL, Dart, PHP, Python.
 - **Web dan mobile:** React, Next.js, Vite, Tailwind CSS, Flutter, Node.js, Express, REST API.
 - **Basis data:** PostgreSQL, MySQL atau MariaDB, Prisma ORM, Knex.js.
-- **Tools dan praktik:** Git, GitHub, Vercel, Netlify, JWT, validasi input, Playwright, Vitest.
+- **Tools dan praktik:** Git, GitHub, Vercel, Netlify, Nginx, PM2, Docker, Better Auth, JWT, validasi Zod, Playwright, Vitest.
 - **Kolaborasi:** Koordinasi tim, komunikasi, kerja sama, perencanaan kegiatan, dan pemecahan masalah.
 
 ## Pengalaman organisasi
@@ -53,29 +54,29 @@ Surat Pencatatan Ciptaan, Kementerian Hukum RI. Nomor pencatatan 001584450; perm
 
 OpenAI Academy | 30 Juni 2026 | ID qcvcdqayjl.
 
-**Pelatihan pengembangan perangkat lunak dengan AI**
+**Pelatihan pengembangan perangkat lunak & AI (IBM SkillsBuild & ICGSTM 2026)**
 
-IBM SkillsBuild | 2025-2026. Use Generative AI for Software Development, IBM Granite Models for Software Development, serta Code Generation and Optimization Using IBM Granite.
+IBM SkillsBuild (2025-2026): Use Generative AI for Software Development, IBM Granite Models for Software Development, Code Generation & Optimization Using IBM Granite, Classifying Data Using IBM Granite, Unleashing the Power of AI Agents, serta Getting Started with Data. Peserta ICGSTM 2026 (INTI International University, Juli 2026).
 
 ## Pengalaman proyek
 
-### VenueConnect Polinela
+### VenueConnect Polinela (veneuconnect.web.id)
 
-Mengembangkan sistem reservasi, peminjaman, dan penyewaan fasilitas kampus dengan katalog gedung, alur pengajuan, serta pengelolaan data melalui dashboard.
+Mengembangkan portal reservasi, peminjaman internal, dan penyewaan 15 gedung Polinela dengan kalender real-time, proteksi anti-bentrok PostgreSQL (btree_gist), RBAC 5 peran (termasuk verifikasi BLU & serah-terima kunci), serta ekspor rekap PDF dan Excel.
 
-Teknologi: Next.js, React, TypeScript, Prisma, PostgreSQL
+Teknologi: Next.js, React, Tailwind CSS, Better Auth, Prisma, PostgreSQL, Nginx, PM2
 
-### SIM ORMAWA dan HMJ
+### SIM ORMAWA dan HMJ (sim-ormawa-polinela.vercel.app)
 
-Mengembangkan sistem organisasi mahasiswa dengan arsitektur multi-tenant, pengelolaan anggota dan program kerja, serta pembatasan akses berdasarkan peran dan organisasi.
+Mengembangkan secara kolaboratif bersama Reza Fahmi sistem informasi multi-tenant untuk ORMAWA/UKM, HMJ, dan HIMA Polinela (8 jurusan, 43 prodi) dengan isolasi data ketat, workflow review proker/LPJ, keuangan, inventaris, dan audit log SHA-256 (tercatat HKI No. 001584450).
 
-Teknologi: Next.js, TypeScript, Express, Prisma, MySQL
+Teknologi: Next.js, TypeScript, Tailwind CSS, Express, Prisma, MySQL
 
-### POINTER PHOTOBOOTH
+### POINTER PHOTOBOOTH (riri-frontend-three.vercel.app)
 
-Mengembangkan kiosk foto berbasis browser dengan pilihan bingkai, pengambilan dan retake foto, pengolahan Canvas, cetak 4R, serta berbagi hasil melalui QR.
+Mengembangkan kiosk foto berbasis browser dengan otorisasi PIN operator, live framing overlay, retake per kolom, komposisi Canvas 300 DPI, cetak tetap 4R via Print Bridge, serta cloud share QR bertoken.
 
-Teknologi: Next.js, React, Express, Prisma, PostgreSQL, S3-compatible storage
+Teknologi: Next.js, React, TypeScript, Tailwind CSS, Express, Prisma, Neon PostgreSQL, Cloudflare R2
 
 ### Smart Attendance atau ABSENAPEL
 
@@ -137,8 +138,8 @@ Berkontribusi pada konsep dan prototipe UX transaksi inklusif bagi pengguna Tuli
 
 Teknologi: Prototipe HTML, CSS, JavaScript; perancangan UX
 
-### TEGO.DEV
+### TEGO.DEV (tegosaputra.web.id)
 
-Mengembangkan portofolio pribadi untuk menampilkan profil, proyek, sertifikat, CV, dan kontak dengan antarmuka responsif, animasi, serta struktur komponen bertipe.
+Mengembangkan portofolio pribadi untuk menampilkan profil, proyek, 11 sertifikat & HKI, CV, dan kontak dengan antarmuka responsif, animasi fisika, serta pengujian otomatis Playwright.
 
 Teknologi: React, TypeScript, Vite, Motion, Lenis
