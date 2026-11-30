@@ -232,7 +232,7 @@ const projects: Project[] = [
       "POINTER PHOTOBOOTH adalah aplikasi web photobooth kiosk yang memisahkan antarmuka klien dari layanan API dan penyimpanan. Tamu dapat memilih kategori frame, berpose dengan live framing overlay, mengulang foto pada kolom tertentu saja, menyesuaikan kecerahan/kontras, mencetak format 4R (termasuk strip kembar), serta mengunduh hasil lewat QR code.",
     note: "Membutuhkan izin akses kamera browser untuk mencoba sesi foto.",
     screenshot: "/assets/project-photobooth.png",
-    screenshotSize: { width: 1918, height: 886 },
+    screenshotSize: { width: 1440, height: 720 },
     visual: { eyebrow: "Photo kiosk", lines: ["Per-slot retake", "4R 300 DPI print", "Tokenized QR share"] },
     features: [
       "Otorisasi sesi operator dengan PIN keypad sentuh dan katalog frame berfilter kategori",
@@ -272,7 +272,7 @@ const projects: Project[] = [
       "Komposisi raster beresolusi cetak (1200×1800 px) secara client-side dengan HTML5 Canvas",
       "Integrasi penyimpanan objek S3-compatible (Cloudflare R2 / B2) dengan akses token privat dan retensi otomatis",
     ],
-    live: "https://riri-frontend-three.vercel.app",
+    live: "https://photobooth1-swart.vercel.app/",
     repo: "https://github.com/tegokkk/PHOTOBOOTH1",
   },
   {
