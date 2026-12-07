@@ -74,7 +74,7 @@ Membuat website katalog sewa papan ucapan akrilik di Bandar Lampung. Menampilkan
 
 Teknologi: Next.js, React, CSS Modules, Lenis
 
-## Organisasi
+## Pengalaman Organisasi
 
 ### Himpunan Mahasiswa Manajemen Informatika (HIMA POINTER) — Wakil Kepala Divisi Minat dan Bakat
 
