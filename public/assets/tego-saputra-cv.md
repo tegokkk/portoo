@@ -1,97 +1,91 @@
-# TEGO SAPUTRA
+# Tego Saputra
 
-Mahasiswa Manajemen Informatika | Full-Stack Web Developer
+Full-Stack Web Developer
 
-<tegosaputra02@gmail.com> | Bandar Lampung, Indonesia
+<tegosaputra02@gmail.com> | Bandar Lampung, Indonesia | Freelance, magang, atau full-time
 
-Portfolio: [tegosaputra.web.id](https://tegosaputra.web.id)
-GitHub: [github.com/tegokkk](https://github.com/tegokkk)
-LinkedIn: [tego-saputra-893782383](https://www.linkedin.com/in/tego-saputra-893782383/)
+Portfolio: [tegosaputra.web.id](https://tegosaputra.web.id) | GitHub: [github.com/tegokkk](https://github.com/tegokkk) | LinkedIn: [tego-saputra-893782383](https://www.linkedin.com/in/tego-saputra-893782383/)
 
 ## Profil
 
-Mahasiswa D3 Manajemen Informatika di Politeknik Negeri Lampung dengan pengalaman mengembangkan aplikasi web full-stack dan mobile melalui proyek perkuliahan dan pribadi. Terbiasa merancang antarmuka, REST API, dan basis data, serta mengintegrasikan autentikasi dan hak akses. Aktif berorganisasi dengan pengalaman koordinasi tim dan pelaksanaan kegiatan mahasiswa.
+Mahasiswa D3 Manajemen Informatika di Politeknik Negeri Lampung. Mengembangkan aplikasi web dengan React, Next.js, Node.js, PostgreSQL, dan MySQL. Proyek yang dikerjakan mencakup reservasi fasilitas kampus, pengelolaan organisasi mahasiswa, dan photobooth berbasis browser.
 
 ## Pendidikan
 
-Politeknik Negeri Lampung
-D3 Manajemen Informatika, Jurusan Teknologi Informasi | 2024 - Sekarang
+**Politeknik Negeri Lampung** — D3 Manajemen Informatika, Jurusan Teknologi Informasi | 2024 - Sekarang
+Fokus pada pengembangan aplikasi web, basis data, dan rekayasa perangkat lunak full-stack melalui proyek praktis.
 
 ## Keterampilan
 
-- **Bahasa:** JavaScript, TypeScript, HTML, CSS, SQL, Dart, PHP, Python.
-- **Web dan mobile:** React, Next.js, Vite, Tailwind CSS, Flutter, Node.js, Express, REST API.
-- **Basis data:** PostgreSQL, MySQL atau MariaDB, Prisma ORM, Knex.js.
-- **Tools dan praktik:** Git, GitHub, Vercel, Netlify, Nginx, PM2, Docker, Better Auth, JWT, validasi Zod, Playwright, Vitest.
-- **Kolaborasi:** Koordinasi tim, komunikasi, kerja sama, perencanaan kegiatan, dan pemecahan masalah.
+- **Frontend:** React 19, Next.js, TypeScript, Vite, React Router, Tailwind CSS, CSS Modules, Framer Motion, GSAP, Lenis, Axios, HTML / CSS / JavaScript.
+- **Backend & API:** Node.js, Express, Next.js API, PHP, Python, Prisma ORM, REST API.
+- **Database & Storage:** PostgreSQL, MySQL / MariaDB, Supabase, Cloudflare R2.
+- **Mobile:** Flutter, Dart, Android.
+- **AI & Voice:** Vercel AI SDK, Google Gemini, OpenAI API, SpeechRecognition, pyttsx3.
+- **Security, Testing & Tooling:** JWT, Bcrypt, Better Auth, Zod, Joi, Playwright, Vitest, Docker, Nginx, PM2, GitHub, Vercel, Netlify.
 
-## Pengalaman organisasi
+## Proyek
 
-### Himpunan Mahasiswa Manajemen Informatika (HIMA POINTER)
+### VenueConnect Polinela — Full-Stack Developer
 
-#### Wakil Kepala Divisi Minat dan Bakat
+Web: [veneuconnect.web.id](https://veneuconnect.web.id/) | Kode: [github.com/tegokkk/venueconnect](https://github.com/tegokkk/venueconnect)
 
-- Berperan dalam koordinasi dan pelaksanaan program kerja bidang minat dan bakat mahasiswa.
-- Membantu menyusun perencanaan kegiatan dan melakukan koordinasi dengan anggota organisasi.
-- Mendukung pengembangan kreativitas, potensi, serta partisipasi mahasiswa melalui kegiatan organisasi.
-- Melakukan komunikasi dan kerja sama dengan berbagai pihak untuk mendukung kelancaran kegiatan.
+Mengembangkan sistem reservasi dan penyewaan 15 gedung Polinela. Menerapkan pencegahan jadwal bentrok di PostgreSQL, akses untuk 5 peran, verifikasi pembayaran BLU, dan serah-terima kunci. Mendukung berkas privat, ekspor PDF/Excel, serta deployment di VPS Ubuntu dengan Nginx dan PM2.
 
-## Pengalaman kepanitiaan
+Teknologi: Next.js, React, Tailwind CSS, Better Auth, Prisma ORM, PostgreSQL, Nginx, PM2
 
-### Koordinator Lapangan - Musyawarah Besar (MUBES) 2025
+### SIM ORMAWA & HMJ — Pengembang bersama
 
-- Membantu mengoordinasikan persiapan dan pelaksanaan kegiatan di lapangan.
-- Memastikan koordinasi antarpanitia berjalan dengan baik.
-- Mendukung kelancaran teknis acara sesuai dengan susunan kegiatan.
+Web: [sim-ormawa-polinela.vercel.app](https://sim-ormawa-polinela.vercel.app/) | Kode: [github.com/Rezafahmi17/pengelolaan-ormawa-hmj-dan-hima](https://github.com/Rezafahmi17/pengelolaan-ormawa-hmj-dan-hima)
 
-## Sertifikasi dan pencatatan ciptaan
+Bersama Reza Fahmi, membangun sistem pengelolaan organisasi untuk 8 jurusan dan 43 prodi. Memisahkan data tiap organisasi, mengatur persetujuan program kerja dan LPJ, serta mengembangkan modul keuangan, inventaris, dan audit log. Diuji dengan Vitest dan Playwright; tercatat sebagai HKI No. 001584450.
 
-### Pencipta bersama program komputer SIM ORMAWA dan HMJ
+Teknologi: Next.js, React, TypeScript, Tailwind CSS, Express, Prisma ORM, MySQL
 
-Surat Pencatatan Ciptaan, Kementerian Hukum RI. Nomor pencatatan 001584450; permohonan 3 November 2026.
+### Pointer Photobooth — Full-Stack Developer
 
-### AI Foundations
+Web: [photobooth1-swart.vercel.app](https://photobooth1-swart.vercel.app/) | Kode: [github.com/tegokkk/PHOTOBOOTH1](https://github.com/tegokkk/PHOTOBOOTH1)
 
-OpenAI Academy | 30 Juni 2026 | ID qcvcdqayjl.
+Membangun photobooth berbasis browser dengan PIN operator, pilihan frame, dukungan multi-kamera, dan pengambilan ulang foto per kolom. Mengolah hasil dengan HTML5 Canvas untuk cetak 4R dan strip kembar, serta berbagi foto melalui QR dengan token akses privat.
 
-### Pelatihan pengembangan perangkat lunak & AI (IBM SkillsBuild & ICGSTM 2026)
+Teknologi: Next.js, React, TypeScript, Tailwind CSS, Express, Prisma ORM, PostgreSQL, Cloudflare R2
 
-IBM SkillsBuild (2025-2026): Use Generative AI for Software Development, IBM Granite Models for Software Development, Code Generation & Optimization Using IBM Granite, Classifying Data Using IBM Granite, Unleashing the Power of AI Agents, serta Getting Started with Data. Peserta ICGSTM 2026 (INTI International University, Juli 2026).
+### AbsenApel — Full-Stack Developer
 
-## Pengalaman proyek
+Web: [projekmandiri.netlify.app](https://projekmandiri.netlify.app) | Kode: [github.com/tegokkk/ABSENAPEL](https://github.com/tegokkk/ABSENAPEL)
 
-### VenueConnect Polinela (veneuconnect.web.id)
+Mengembangkan presensi apel dengan validasi radius GPS dan bukti selfie langsung. Menyediakan pengajuan izin, riwayat kehadiran, serta dashboard admin untuk mengatur jadwal dan lokasi apel. Tercatat sebagai pencipta bersama SMART ATTENDANCE, No. 001678309.
 
-Mengembangkan portal reservasi, peminjaman internal, dan penyewaan 15 gedung Polinela dengan kalender real-time, proteksi anti-bentrok PostgreSQL (`btree_gist`), RBAC 5 peran (termasuk verifikasi BLU & serah-terima kunci), serta ekspor rekap PDF dan Excel.
+Teknologi: React 19, Vite, Tailwind CSS, Framer Motion, Node.js, Express, Prisma ORM, PostgreSQL, Supabase, JWT, Bcrypt
 
-Teknologi: Next.js, React, Tailwind CSS, Better Auth, Prisma, PostgreSQL, Nginx, PM2
+### CariMakan — Full-Stack Developer
 
-### SIM ORMAWA dan HMJ (sim-ormawa-polinela.vercel.app)
+Web: [carimakan2.netlify.app](https://carimakan2.netlify.app) | Kode: [github.com/tegokkk/CARIMAKAN](https://github.com/tegokkk/CARIMAKAN)
 
-Kolaborasi bersama Reza Fahmi membangun sistem informasi multi-tenant untuk ORMAWA/UKM, HMJ, dan HIMA Polinela (8 jurusan, 43 prodi) dengan isolasi data ketat, workflow review proker/LPJ, keuangan, inventaris, dan audit log SHA-256 (tercatat HKI No. 001584450).
+Membangun aplikasi pemesanan makanan dengan pencarian menu, keranjang persisten, riwayat pesanan, favorit, dan ulasan. Menerapkan validasi checkout di client dan server serta panel admin untuk mengelola menu dan pesanan.
 
-Teknologi: Next.js, TypeScript, Tailwind CSS, Express, Prisma, MySQL
+Teknologi: React 19, Vite, Tailwind CSS, GSAP, Lenis, Node.js, Express, Prisma ORM, PostgreSQL, Supabase, JWT, Bcrypt, Zod
 
-### POINTER PHOTOBOOTH (photobooth1-swart.vercel.app)
+### Decormoment.bdl — Frontend Developer
 
-Mengembangkan kiosk foto berbasis browser dengan otorisasi PIN operator, live framing overlay, retake per kolom, komposisi Canvas 300 DPI, cetak tetap 4R via Print Bridge, serta cloud share QR bertoken.
+Web: [decormoment-bdl.vercel.app](https://decormoment-bdl.vercel.app/) | Kode: [github.com/tegokkk/DECORMOMENT.BDL](https://github.com/tegokkk/DECORMOMENT.BDL)
 
-Teknologi: Next.js, React, TypeScript, Tailwind CSS, Express, Prisma, Neon PostgreSQL, Cloudflare R2
-
-### ABSENAPEL (projekmandiri.netlify.app)
-
-Mengembangkan sistem presensi apel digital berbasis web untuk lingkungan akademik dengan validasi radius GPS otomatis, bukti selfie kamera langsung, pengajuan izin mahasiswa, serta dashboard admin untuk jadwal, titik lokasi, dan rekap real-time.
-
-Teknologi: React, Express, JWT, Prisma, PostgreSQL
-
-### CARIMAKAN (carimakan2.netlify.app)
-
-Mengembangkan platform pemesanan kuliner lokal dengan katalog menu, keranjang belanja, checkout, riwayat pesanan, favorit, ulasan pelanggan, serta panel admin untuk pengelolaan menu dan status pesanan.
-
-Teknologi: React, Tailwind CSS, GSAP, Express, Prisma, PostgreSQL
-
-### DECORMOMENT.BDL (decormoment-bdl.vercel.app)
-
-Mengembangkan katalog web penyewaan papan ucapan akrilik di Bandar Lampung dengan galeri responsif, pricelist transparan, generator pesan reservasi otomatis ke WhatsApp admin, serta optimasi SEO lokal.
+Membuat website katalog sewa papan ucapan akrilik di Bandar Lampung. Menampilkan galeri, daftar harga, FAQ, dan pesan reservasi otomatis ke WhatsApp. Mengoptimalkan aset untuk perangkat mobile dan SEO lokal.
 
 Teknologi: Next.js, React, CSS Modules, Lenis
+
+## Organisasi
+
+### Himpunan Mahasiswa Manajemen Informatika (HIMA POINTER) — Wakil Kepala Divisi Minat dan Bakat
+
+- Mengoordinasikan perencanaan dan pelaksanaan program kerja bidang minat dan bakat mahasiswa bersama anggota divisi.
+- Mendukung pengembangan kreativitas, potensi, serta partisipasi mahasiswa melalui kegiatan organisasi dan kerja sama lintas pihak.
+
+## Sertifikasi & Hak Cipta
+
+- **HKI — SMART ATTENDANCE: Sistem Informasi Presensi Apel Mahasiswa dengan Validasi Lokasi GPS dan Dokumentasi Swafoto** — Kementerian Hukum RI | Tego Saputra, pencipta bersama · Permohonan 3 Desember 2026 (`EC002026256833`) · No. Pencatatan `001678309`.
+- **HKI — Sistem Informasi Manajemen ORMAWA dan HMJ Berbasis Web dengan Arsitektur Multi-Tenant** — Kementerian Hukum RI | Pencipta bersama · Permohonan 3 November 2026 · No. Pencatatan `001584450`.
+- **AI Foundations** — OpenAI Academy | 30 Juni 2026 · ID: `qcvcdqayjl` ([Verifikasi](https://academy.openai.com/public/certificate/qcvcdqayjl)).
+- **ICGSTM 2026 — Certificate of Participation** — INTI International University | 22 Juli 2026.
+- **IBM SkillsBuild — Data & AI Agents (28 September 2026):** *Unleashing the Power of AI Agents* (`ALM-COURSE_3825456`), *Classifying Data Using IBM Granite* (`ALM-COURSE_4058910`), *Getting Started with Data* — Completion (`PLAN-14F2691E3A32`) & [Credly Badge](https://www.credly.com/badges/a615b74a-2a9a-4fd3-8d44-5b2d5f6acf0f).
+- **IBM SkillsBuild — Generative AI & Granite for Software Development (11 September 2025):** *Use Generative AI for Software Development* (`MDL-504`), *IBM Granite Models for Software Development* (`MDL-567`), *Code Generation and Optimization Using IBM Granite* — Completion (`MDL-566`) & [Credly Badge](https://www.credly.com/badges/ed1a754e-fa70-4f26-893e-c2a03f2c3ed5).

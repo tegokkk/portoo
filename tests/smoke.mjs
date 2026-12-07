@@ -116,11 +116,16 @@ try {
   await section(page,'certificates')
   const gallery=page.locator('[data-slot="picture-rail-gallery"]')
   const cards=gallery.locator('[data-frame]')
-  assert.equal(await cards.count(),11)
-  for(let i=0;i<11;i++) {
+  assert.equal(await cards.count(),12)
+  for(let i=0;i<12;i++) {
     const trigger=cards.nth(i)
     await trigger.focus(); await page.keyboard.press('Enter')
     const pdf=await page.getByRole('link',{name:'Open PDF',exact:true}).getAttribute('href')
+    if(i===0) {
+      assert.equal(pdf,'/assets/hki-smart-attendance.pdf')
+      assert((await page.getByRole('dialog').innerText()).includes('001678309'))
+      assert((await page.getByRole('dialog').innerText()).includes('Tego Saputra (pencipta bersama)'))
+    }
     const response=await context.request.get(baseUrl+pdf)
     assert.equal(response.status(),200)
     assert((await response.body()).subarray(0,5).toString()==='%PDF-')
@@ -129,7 +134,7 @@ try {
   await cards.first().focus(); await page.keyboard.press('Home'); await page.keyboard.press('ArrowRight')
   assert.equal(await gallery.getAttribute('data-active'),'1','Rail keyboard navigation')
   await page.keyboard.press('End'); await page.keyboard.press('ArrowRight')
-  assert.equal(await gallery.getAttribute('data-active'),'10','Finite certificate rail')
+  assert.equal(await gallery.getAttribute('data-active'),'11','Finite certificate rail')
 
   await section(page,'contact')
   await page.getByRole('button',{name:'Send message',exact:true}).click()
@@ -174,7 +179,7 @@ try {
   }
   assert.deepEqual(errors,[],'Browser runtime errors')
   assert.deepEqual(missingAssets,[],'Missing served assets')
-  console.log('PASS: 9 viewport widths; project selection/drag/keyboard; 7 PDFs; modal wheel/focus/Escape; CV; ID flip; finite gallery; mocked form validation/loading/success/server/network failures.')
+  console.log('PASS: 9 viewport widths; project selection/drag/keyboard; 12 certificate PDFs; modal wheel/focus/Escape; CV; ID flip; finite gallery; mocked form validation/loading/success/server/network failures.')
 } finally {
   if(browser) await browser.close()
   if(server.pid) {

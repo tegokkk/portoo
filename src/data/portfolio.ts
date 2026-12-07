@@ -66,12 +66,12 @@ const projects: Project[] = [
     slug: "absenapel",
     name: "ABSENAPEL",
     subtitle: "Smart Attendance",
-    roleBadge: "Full-Stack Developer",
+    roleBadge: "Full-Stack Developer · HKI #001678309",
     impactSummary:
       "Sistem presensi apel akademik dengan kunci radius GPS dan bukti selfie langsung, lengkap dengan rekap admin real-time.",
     summary:
       "Web absensi apel digital dengan validasi radius GPS, selfie kamera langsung, perizinan, dan dashboard rekap admin.",
-    note: "Demo Netlify mungkin membutuhkan beberapa detik saat cold-start.",
+    note: "Tego Saputra tercatat sebagai pencipta bersama SMART ATTENDANCE (No. 001678309, permohonan EC002026256833 tanggal 3 Desember 2026). Surat pencatatan tersedia di bagian Certificates. Demo Netlify mungkin membutuhkan beberapa detik saat cold-start.",
     screenshot: "/assets/project-absenapel.png",
     screenshotSize: { width: 1918, height: 943 },
     visual: {
@@ -79,7 +79,7 @@ const projects: Project[] = [
       lines: ["GPS radius check", "Selfie proof", "Admin recap"],
     },
     description:
-      "ABSENAPEL adalah sistem presensi apel digital berbasis web untuk lingkungan akademik. Mahasiswa melakukan absensi dengan validasi radius GPS dan foto selfie langsung, sementara admin mengelola jadwal, lokasi titik apel, serta rekap data secara real-time.",
+      "ABSENAPEL adalah sistem presensi apel digital berbasis web untuk lingkungan akademik. Mahasiswa melakukan absensi dengan validasi radius GPS dan foto selfie langsung, sementara admin mengelola jadwal, lokasi titik apel, serta rekap data secara real-time. Tercatat dengan judul SMART ATTENDANCE: Sistem Informasi Presensi Apel Mahasiswa dengan Validasi Lokasi GPS dan Dokumentasi Swafoto, No. 001678309, dengan Tego Saputra sebagai salah satu pencipta.",
     features: [
       "Validasi radius GPS otomatis saat absen",
       "Selfie kamera langsung sebagai bukti kehadiran",
@@ -125,7 +125,7 @@ const projects: Project[] = [
     metrics: [
       { label: "Core Features", value: "5+" },
       { label: "Tech Stack", value: "Full-Stack" },
-      { label: "Role", value: "Solo Dev" },
+      { label: "Role", value: "Full-Stack Developer" },
     ],
     challenges: [
       "Mencegah manipulasi lokasi GPS dari browser atau perangkat mahasiswa",
@@ -456,6 +456,18 @@ const certificate: Certificate = {
 }
 
 const certificates: Certificate[] = [
+  {
+    slug: "hki-smart-attendance",
+    name: "HKI — SMART ATTENDANCE: Sistem Informasi Presensi Apel Mahasiswa dengan Validasi Lokasi GPS dan Dokumentasi Swafoto",
+    issuer: "Kementerian Hukum Republik Indonesia",
+    recipient: "Tego Saputra (pencipta bersama)",
+    issuedAt: "3 Desember 2026 (tanggal permohonan)",
+    credentialId: "Nomor pencatatan: 001678309 · Permohonan: EC002026256833",
+    file: "/assets/hki-smart-attendance.pdf",
+    preview: "/assets/hki-smart-attendance.png",
+    backPreview: "/assets/hki-smart-attendance-page-2.png",
+    previewSize: { width: 849, height: 1200 },
+  },
   {
     slug: "hki-ormawa-hmj",
     name: "HKI — Sistem Informasi Manajemen ORMAWA dan HMJ Berbasis Web dengan Arsitektur Multi-Tenant",
