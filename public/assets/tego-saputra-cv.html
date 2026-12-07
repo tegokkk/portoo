@@ -1,300 +1,189 @@
 <!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CV — Tego Saputra</title>
-    <style>
-      @page { size: A4; margin: 15mm 17mm; }
-      * { box-sizing: border-box; }
-      body { margin: 0; color: #222; background: #e9e9e7;
-        font: 10pt/1.48 Arial, Helvetica, sans-serif;
-        -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-      main { max-width: 210mm; margin: 28px auto; }
-      .page { background: #fff; padding: 15mm 17mm; margin-bottom: 24px;
-        min-height: 297mm; display: flex; flex-direction: column; }
-      header { padding-bottom: 13px; margin-bottom: 16px; border-bottom: 1px solid #333; }
-      h1 { margin: 0 0 4px; font: normal 30pt/1.1 Georgia, 'Times New Roman', serif;
-        letter-spacing: -0.035em; }
-      .role { margin: 0 0 10px; font-size: 10.5pt; }
-      .contact { margin: 0 0 3px; font-size: 8.6pt; color: #444; }
-      a { color: inherit; text-decoration: underline; text-underline-offset: 2px;
-        text-decoration-color: #aaa; overflow-wrap: anywhere; }
-      section { margin-bottom: 15px; }
-      h2 { margin: 0 0 8px; font: normal 13pt/1.2 Georgia, 'Times New Roman', serif;
-        break-after: avoid; }
-      h3 { margin: 0; font-size: 10pt; line-height: 1.4; font-weight: 700; }
-      p { margin: 0 0 4px; }
-      ul { margin: 4px 0 0; padding-left: 16px; }
-      li { margin-bottom: 3px; }
-      .row-head, .project-title { display: flex; justify-content: space-between;
-        align-items: baseline; gap: 12px; }
-      .meta, .project-role { font-size: 8.5pt; color: #555; font-weight: normal; }
-      .meta { flex-shrink: 0; }
-      .project-role { white-space: nowrap; }
-      .skills-grid p { margin-bottom: 3px; font-size: 9pt; line-height: 1.4; }
-      .project { margin-bottom: 14px; break-inside: avoid; }
-      .project:last-child { margin-bottom: 0; }
-      .project-title { margin-bottom: 2px; }
-      .project-links { margin-bottom: 5px; font-size: 8pt; color: #555; line-height: 1.4; }
-      .project p.desc { font-size: 9.5pt; line-height: 1.48; margin-bottom: 4px; }
-      .project p.stack { font-size: 8.3pt; line-height: 1.4; color: #555; margin: 0; }
-      .org-item { break-inside: avoid; font-size: 9.5pt; }
-      .org-item .row-head { display: block; }
-      .cert-item { margin-bottom: 9px; font-size: 9pt; line-height: 1.45; break-inside: avoid; }
-      .cert-item:last-child { margin-bottom: 0; }
-      code { font: inherit; }
-      .page-footer { margin-top: auto; padding-top: 10px; display: flex;
-        justify-content: space-between; gap: 12px; font-size: 8pt; color: #666; }
-      .continuation { display: flex; justify-content: space-between; margin-bottom: 18px;
-        padding-bottom: 8px; border-bottom: 1px solid #bbb; font-size: 8.5pt; color: #555; }
-      @media print {
-        body { background: #fff; }
-        main { margin: 0; max-width: none; }
-        .page { padding: 0; margin: 0; min-height: 266mm; }
-        .page + .page { break-before: page; }
-      }
-      @media screen and (max-width: 640px) {
-        main { margin: 0; }
-        .page { padding: 28px 22px; margin-bottom: 12px; min-height: auto; }
-        .row-head, .project-title { flex-direction: column; gap: 1px; }
-        .meta { flex-shrink: 1; }
-        .project-role { white-space: normal; }
-        .page-footer { margin-top: 18px; }
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <article class="page">
-        <header>
-          <h1>Tego Saputra</h1>
-          <p class="role">
-            Full-Stack Web Developer
-          </p>
-          <p class="contact">
-            <a href="mailto:tegosaputra02@gmail.com">tegosaputra02@gmail.com</a> &nbsp;|&nbsp;
-            Bandar Lampung, Indonesia &nbsp;|&nbsp;
-            Freelance, magang, atau full-time
-          </p>
-          <p class="contact">
-            Portfolio: <a href="https://tegosaputra.web.id">tegosaputra.web.id</a> &nbsp;|&nbsp;
-            GitHub: <a href="https://github.com/tegokkk">github.com/tegokkk</a> &nbsp;|&nbsp;
-            LinkedIn: <a href="https://www.linkedin.com/in/tego-saputra-893782383/">Tego Saputra</a>
-          </p>
-        </header>
-
-        <section>
-          <h2>Profil</h2>
-          <p>Mahasiswa D3 Manajemen Informatika di Politeknik Negeri Lampung. Mengembangkan aplikasi web dengan React, Next.js, Node.js, PostgreSQL, dan MySQL. Proyek yang dikerjakan mencakup reservasi fasilitas kampus, pengelolaan organisasi mahasiswa, dan photobooth berbasis browser.</p>
-        </section>
-
-        <section>
-          <h2>Pendidikan</h2>
-          <div class="row-head">
-            <h3>Politeknik Negeri Lampung</h3>
-            <span class="meta">2024 – Sekarang</span>
-          </div>
-          <p>
-            D3 Manajemen Informatika, Jurusan Teknologi Informasi.
-          </p>
-        </section>
-
-        <section class="skills-grid">
-          <h2>Keterampilan Teknis</h2>
-          <p>
-            <b>Frontend:</b> React 19, Next.js, TypeScript, Vite, React Router, Tailwind CSS, CSS
-            Modules, Framer Motion, GSAP, Lenis, Axios, HTML / CSS / JavaScript.
-          </p>
-          <p>
-            <b>Backend &amp; API:</b> Node.js, Express, Next.js API, PHP, Python, Prisma ORM, REST API.
-          </p>
-          <p>
-            <b>Database &amp; Storage:</b> PostgreSQL, MySQL / MariaDB, Supabase, Cloudflare R2.
-          </p>
-          <p>
-            <b>Mobile:</b> Flutter, Dart, Android.
-          </p>
-          <p>
-            <b>AI &amp; Voice:</b> Vercel AI SDK, Google Gemini, OpenAI API, SpeechRecognition, pyttsx3.
-          </p>
-          <p>
-            <b>Security, Testing &amp; Tooling:</b> JWT, Bcrypt, Better Auth, Zod, Joi, Playwright,
-            Vitest, Docker, Nginx, PM2, GitHub, Vercel, Netlify.
-          </p>
-        </section>
-
-        <section>
-          <h2>Proyek</h2>
-
-          <div class="project">
-            <div class="project-title">
-              <h3>VenueConnect Polinela</h3>
-              <span class="project-role">Full-Stack Developer</span>
-            </div>
-            <div class="project-links">
-              Web: <a href="https://veneuconnect.web.id/">veneuconnect.web.id</a> &nbsp;|&nbsp;
-              Kode: <a href="https://github.com/tegokkk/venueconnect">github.com/tegokkk/venueconnect</a>
-            </div>
-            <p class="desc">Mengembangkan sistem reservasi dan penyewaan 15 gedung Polinela. Menerapkan pencegahan jadwal bentrok di PostgreSQL, akses untuk 5 peran, verifikasi pembayaran BLU, dan serah-terima kunci. Mendukung berkas privat, ekspor PDF/Excel, serta deployment di VPS Ubuntu dengan Nginx dan PM2.</p>
-            <p class="stack">
-              Teknologi: Next.js, React, Tailwind CSS, Better Auth, Prisma ORM, PostgreSQL, Nginx, PM2
-            </p>
-          </div>
-
-          <div class="project">
-            <div class="project-title">
-              <h3>SIM ORMAWA &amp; HMJ</h3>
-              <span class="project-role">Pengembang bersama</span>
-            </div>
-            <div class="project-links">
-              Web: <a href="https://sim-ormawa-polinela.vercel.app/">sim-ormawa-polinela.vercel.app</a> &nbsp;|&nbsp;
-              Kode: <a href="https://github.com/Rezafahmi17/pengelolaan-ormawa-hmj-dan-hima">GitHub / pengelolaan-ormawa-hmj-dan-hima</a>
-            </div>
-            <p class="desc">Bersama Reza Fahmi, membangun sistem pengelolaan organisasi untuk 8 jurusan dan 43 prodi. Memisahkan data tiap organisasi, mengatur persetujuan program kerja dan LPJ, serta mengembangkan modul keuangan, inventaris, dan audit log. Diuji dengan Vitest dan Playwright; tercatat sebagai HKI No. 001584450.</p>
-            <p class="stack">
-              Teknologi: Next.js, React, TypeScript, Tailwind CSS, Express, Prisma ORM, MySQL
-            </p>
-          </div>
-
-          <div class="project">
-            <div class="project-title">
-              <h3>Pointer Photobooth</h3>
-              <span class="project-role">Full-Stack Developer</span>
-            </div>
-            <div class="project-links">
-              Web: <a href="https://photobooth1-swart.vercel.app/">photobooth1-swart.vercel.app</a> &nbsp;|&nbsp;
-              Kode: <a href="https://github.com/tegokkk/PHOTOBOOTH1">github.com/tegokkk/PHOTOBOOTH1</a>
-            </div>
-            <p class="desc">Membangun photobooth berbasis browser dengan PIN operator, pilihan frame, dukungan multi-kamera, dan pengambilan ulang foto per kolom. Mengolah hasil dengan HTML5 Canvas untuk cetak 4R dan strip kembar, serta berbagi foto melalui QR dengan token akses privat.</p>
-            <p class="stack">
-              Teknologi: Next.js, React, TypeScript, Tailwind CSS, Express, Prisma ORM, PostgreSQL, Cloudflare R2
-            </p>
-          </div>
-        </section>
-
-        <div class="page-footer">
-          <span>Tego Saputra — Curriculum Vitae</span>
-          <span>Halaman 1 / 2</span>
-        </div>
-      </article>
-
-      <article class="page">
-        <div class="continuation"><span>Tego Saputra</span><span>Curriculum Vitae</span></div>
-        <section>
-          <h2>Proyek (lanjutan)</h2>
-
-          <div class="project">
-            <div class="project-title">
-              <h3>AbsenApel</h3>
-              <span class="project-role">Full-Stack Developer</span>
-            </div>
-            <div class="project-links">
-              Web: <a href="https://projekmandiri.netlify.app">projekmandiri.netlify.app</a> &nbsp;|&nbsp;
-              Kode: <a href="https://github.com/tegokkk/ABSENAPEL">github.com/tegokkk/ABSENAPEL</a>
-            </div>
-            <p class="desc">Mengembangkan presensi apel dengan validasi radius GPS dan bukti selfie langsung. Menyediakan pengajuan izin, riwayat kehadiran, serta dashboard admin untuk mengatur jadwal dan lokasi apel. Tercatat sebagai pencipta bersama SMART ATTENDANCE, No. 001678309.</p>
-            <p class="stack">
-              Teknologi: React 19, Vite, Tailwind CSS, Framer Motion, Node.js, Express, Prisma ORM, PostgreSQL, Supabase, JWT, Bcrypt
-            </p>
-          </div>
-
-          <div class="project">
-            <div class="project-title">
-              <h3>CariMakan</h3>
-              <span class="project-role">Full-Stack Developer</span>
-            </div>
-            <div class="project-links">
-              Web: <a href="https://carimakan2.netlify.app">carimakan2.netlify.app</a> &nbsp;|&nbsp;
-              Kode: <a href="https://github.com/tegokkk/CARIMAKAN">github.com/tegokkk/CARIMAKAN</a>
-            </div>
-            <p class="desc">Membangun aplikasi pemesanan makanan dengan pencarian menu, keranjang persisten, riwayat pesanan, favorit, dan ulasan. Menerapkan validasi checkout di client dan server serta panel admin untuk mengelola menu dan pesanan.</p>
-            <p class="stack">
-              Teknologi: React 19, Vite, Tailwind CSS, GSAP, Lenis, Node.js, Express, Prisma ORM, PostgreSQL, Supabase, JWT, Bcrypt, Zod
-            </p>
-          </div>
-
-          <div class="project">
-            <div class="project-title">
-              <h3>Decormoment.bdl</h3>
-              <span class="project-role">Frontend Developer</span>
-            </div>
-            <div class="project-links">
-              Web: <a href="https://decormoment-bdl.vercel.app/">decormoment-bdl.vercel.app</a> &nbsp;|&nbsp;
-              Kode: <a href="https://github.com/tegokkk/DECORMOMENT.BDL">github.com/tegokkk/DECORMOMENT.BDL</a>
-            </div>
-            <p class="desc">Membuat website katalog sewa papan ucapan akrilik di Bandar Lampung. Menampilkan galeri, daftar harga, FAQ, dan pesan reservasi otomatis ke WhatsApp. Mengoptimalkan aset untuk perangkat mobile dan SEO lokal.</p>
-            <p class="stack">
-              Teknologi: Next.js, React, CSS Modules, Lenis
-            </p>
-          </div>
-        </section>
-
-        <section>
-          <h2>Organisasi</h2>
-
-          <div class="org-item">
-            <div class="row-head">
-              <h3>Himpunan Mahasiswa Manajemen Informatika (HIMA POINTER)</h3>
-              <span class="meta">Wakil Kepala Divisi Minat dan Bakat</span>
-            </div>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV Tego Saputra</title>
+  <style>
+    @page { size: A4; margin: 25mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #000; background: #eee; font: 10.5pt/1.2 "Times New Roman", Times, serif; }
+    main { width: 210mm; margin: 24px auto; }
+    .page { padding: 25mm; min-height: 297mm; background: white; margin-bottom: 24px; }
+    header { text-align: center; margin-bottom: 9px; }
+    h1 { font-size: 17pt; margin: 0 0 10px; }
+    .role { font-size: 14pt; font-weight: bold; margin-bottom: 9px; }
+    .contact { font-size: 11pt; line-height: 1.5; }
+    p { margin: 0; }
+    a { color: #000; text-decoration: underline; text-underline-offset: 2px; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    th { width: 23%; border-right: .6pt solid #000; text-align: left; font-size: 10.5pt; padding: 3px 6px; vertical-align: top; }
+    td { padding: 3px 6px 5px; vertical-align: top; }
+    tr { border-top: .6pt solid #000; }
+    tr:last-child { border-bottom: .6pt solid #000; }
+    h2 { font-size: 10.5pt; line-height: 1.25; margin: 0; }
+    .entry { margin: 0 0 7px; break-inside: avoid; }
+    .entry:last-child { margin-bottom: 0; }
+    .link { font-style: italic; margin: 1px 0 2px; }
+    .summary { text-align: justify; }
+    ul { margin: 2px 0 0; padding-left: 20px; }
+    li { padding-left: 2px; margin-bottom: 2px; }
+    li:last-child { margin-bottom: 0; }
+    .stack { margin-top: 3px; font-size: 10pt; }
+    .date { float: right; white-space: nowrap; font-weight: bold; margin-left: 8px; }
+    .secondary { font-weight: normal; font-size: 10pt; }
+    .compact li { margin-bottom: 2px; }
+    @media print {
+      body { background: white; }
+      main { width: auto; margin: 0; }
+      .page { min-height: 0; padding: 0; margin: 0; }
+      .page + .page { break-before: page; }
+    }
+    @media screen and (max-width: 800px) {
+      main { width: 100%; margin: 0; }
+      .page { padding: 24px 16px; min-height: auto; }
+      th { width: 26%; font-size: 9pt; overflow-wrap: anywhere; }
+      a { overflow-wrap: anywhere; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <article class="page">
+    <header>
+      <h1>TEGO SAPUTRA</h1>
+      <p class="role">Full-Stack Web Developer</p>
+      <p class="contact"><a href="mailto:tegosaputra02@gmail.com">tegosaputra02@gmail.com</a> | Bandar Lampung, Indonesia</p>
+      <p class="contact"><a href="https://tegosaputra.web.id">tegosaputra.web.id</a> | <a href="https://github.com/tegokkk">github.com/tegokkk</a></p>
+    </header>
+    <table aria-label="Ringkasan dan pengalaman Tego Saputra">
+      <tr>
+        <th scope="row">RINGKASAN</th>
+        <td>
+          <p class="summary">Mahasiswa D3 Manajemen Informatika di Politeknik Negeri Lampung dengan pengalaman pengembangan aplikasi web full-stack. Mengerjakan sistem reservasi fasilitas kampus, presensi mahasiswa, pengelolaan organisasi, dan photobooth berbasis browser. Terbiasa mengembangkan antarmuka, API, autentikasi, dan basis data.</p>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">PENGALAMAN</th>
+        <td>
+          <div class="entry">
+            <h2>VenueConnect Polinela <span class="secondary">| Full-Stack Developer</span></h2>
+            <p class="link"><a href="https://veneuconnect.web.id/">veneuconnect.web.id</a></p>
             <ul>
-              <li>
-                Berperan dalam koordinasi, perencanaan, dan pelaksanaan program kerja bidang minat dan
-                bakat mahasiswa bersama anggota divisi.
-              </li>
-              <li>
-                Mendukung pengembangan kreativitas, potensi, dan partisipasi mahasiswa serta menjalin
-                komunikasi dan kerja sama lintas pihak untuk kelancaran kegiatan.
-              </li>
+              <li>Mengembangkan sistem reservasi dan penyewaan 15 gedung Politeknik Negeri Lampung.</li>
+              <li>Menerapkan pencegahan jadwal bentrok di PostgreSQL, akses untuk 5 peran, verifikasi pembayaran BLU, dan serah-terima kunci.</li>
+              <li>Menyediakan penyimpanan berkas privat, ekspor PDF/Excel, serta deployment di VPS Ubuntu dengan Nginx dan PM2.</li>
+            </ul>
+            <p class="stack"><b>Teknologi:</b> Next.js, React, Tailwind CSS, Better Auth, Prisma ORM, PostgreSQL.</p>
+          </div>
+          <div class="entry">
+            <h2>SIM ORMAWA &amp; HMJ <span class="secondary">| Pengembang bersama</span></h2>
+            <p class="link"><a href="https://sim-ormawa-polinela.vercel.app/">sim-ormawa-polinela.vercel.app</a></p>
+            <ul>
+              <li>Berkolaborasi dengan Reza Fahmi membangun sistem pengelolaan organisasi mahasiswa untuk 8 jurusan dan 43 program studi.</li>
+              <li>Menerapkan pemisahan data tiap organisasi, persetujuan program kerja dan LPJ berjenjang, keuangan, inventaris, dan audit log.</li>
+              <li>Menguji sistem dengan Vitest dan Playwright. Tercatat sebagai pencipta bersama pada HKI No. 001584450.</li>
+            </ul>
+            <p class="stack"><b>Teknologi:</b> Next.js, React, TypeScript, Express, Prisma ORM, MySQL.</p>
+          </div>
+          <div class="entry">
+            <h2>Pointer Photobooth <span class="secondary">| Full-Stack Developer</span></h2>
+            <p class="link"><a href="https://photobooth1-swart.vercel.app/">photobooth1-swart.vercel.app</a></p>
+            <ul>
+              <li>Membangun photobooth berbasis browser dengan PIN operator, pilihan frame, dukungan multi-kamera, dan pengambilan ulang foto per kolom.</li>
+              <li>Mengolah foto dengan HTML5 Canvas untuk cetak 4R dan strip kembar, serta berbagi foto melalui QR dengan token akses privat.</li>
+            </ul>
+            <p class="stack"><b>Teknologi:</b> Next.js, React, TypeScript, Express, Prisma ORM, PostgreSQL, Cloudflare R2.</p>
+          </div>
+          <div class="entry">
+            <h2>AbsenApel / SMART ATTENDANCE <span class="secondary">| Full-Stack Developer</span></h2>
+            <p class="link"><a href="https://projekmandiri.netlify.app">projekmandiri.netlify.app</a></p>
+            <ul>
+              <li>Mengembangkan presensi apel dengan validasi radius GPS, bukti selfie langsung, pengajuan izin, dan riwayat kehadiran.</li>
+              <li>Menyediakan dashboard admin untuk jadwal dan lokasi apel. Tercatat sebagai pencipta bersama pada HKI No. 001678309.</li>
+            </ul>
+            <p class="stack"><b>Teknologi:</b> React, Vite, Node.js, Express, Prisma ORM, PostgreSQL, Supabase, JWT.</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </article>
+  <article class="page">
+    <table aria-label="Lanjutan pengalaman, pendidikan, dan sertifikat Tego Saputra">
+      <tr>
+        <th scope="row">PENGALAMAN<br /><span class="secondary">(lanjutan)</span></th>
+        <td>
+          <div class="entry">
+            <h2>CariMakan <span class="secondary">| Full-Stack Developer</span></h2>
+            <p class="link"><a href="https://carimakan2.netlify.app">carimakan2.netlify.app</a></p>
+            <ul>
+              <li>Membangun aplikasi pemesanan makanan dengan pencarian menu, keranjang persisten, riwayat pesanan, favorit, dan ulasan.</li>
+              <li>Menerapkan validasi checkout di client dan server serta panel admin untuk mengelola menu dan pesanan.</li>
+            </ul>
+            <p class="stack"><b>Teknologi:</b> React, Vite, Node.js, Express, PostgreSQL, Prisma ORM, Zod.</p>
+          </div>
+          <div class="entry">
+            <h2>Decormoment.bdl <span class="secondary">| Frontend Developer</span></h2>
+            <p class="link"><a href="https://decormoment-bdl.vercel.app/">decormoment-bdl.vercel.app</a></p>
+            <ul>
+              <li>Membuat website katalog sewa papan ucapan akrilik di Bandar Lampung dengan galeri, daftar harga, dan FAQ.</li>
+              <li>Mengintegrasikan pesan reservasi otomatis ke WhatsApp serta mengoptimalkan aset mobile dan SEO lokal.</li>
+            </ul>
+            <p class="stack"><b>Teknologi:</b> Next.js, React, CSS Modules, Lenis.</p>
+          </div>
+          <div class="entry">
+            <h2>HIMA POINTER, Politeknik Negeri Lampung</h2>
+            <p><b>Wakil Kepala Divisi Minat dan Bakat</b></p>
+            <ul>
+              <li>Mengoordinasikan perencanaan dan pelaksanaan program kerja bidang minat dan bakat bersama anggota divisi.</li>
+              <li>Mendukung kreativitas dan partisipasi mahasiswa melalui kegiatan organisasi serta kerja sama lintas pihak.</li>
             </ul>
           </div>
-        </section>
-
-        <section>
-          <h2>Sertifikasi &amp; Hak Cipta</h2>
-
-          <div class="cert-item">
-            <b>HKI — SMART ATTENDANCE: Sistem Informasi Presensi Apel Mahasiswa dengan Validasi Lokasi GPS dan Dokumentasi Swafoto</b><br />
-            Kementerian Hukum Republik Indonesia | Tego Saputra, pencipta bersama · Permohonan: 3 Desember 2026 (EC002026256833) · Nomor pencatatan: <b>001678309</b>.
-          </div>
-
-          <div class="cert-item">
-            <b>HKI — Sistem Informasi Manajemen ORMAWA dan HMJ Berbasis Web dengan Arsitektur Multi-Tenant</b><br />
-            Kementerian Hukum Republik Indonesia | Pencipta bersama · Tanggal permohonan: 3 November 2026 · Nomor pencatatan: <b>001584450</b>.
-          </div>
-
-          <div class="cert-item">
-            <b>AI Foundations</b> — OpenAI Academy | 30 Juni 2026 · ID: <code>qcvcdqayjl</code> ·
-            <a href="https://academy.openai.com/public/certificate/qcvcdqayjl">academy.openai.com/public/certificate/qcvcdqayjl</a>
-          </div>
-
-          <div class="cert-item">
-            <b>ICGSTM 2026 — Certificate of Participation</b> — INTI International University | 22 Juli 2026.
-          </div>
-
-          <div class="cert-item">
-            <b>IBM SkillsBuild — Data &amp; AI Agents</b> (28 September 2026):
-            <i>Unleashing the Power of AI Agents</i> (<code>ALM-COURSE_3825456</code>),
-            <i>Classifying Data Using IBM Granite</i> (<code>ALM-COURSE_4058910</code>),
-            <i>Getting Started with Data</i> — Completion (<code>PLAN-14F2691E3A32</code>) &amp;
-            <a href="https://www.credly.com/badges/a615b74a-2a9a-4fd3-8d44-5b2d5f6acf0f">Credly Badge</a>.
-          </div>
-
-          <div class="cert-item">
-            <b>IBM SkillsBuild — Generative AI &amp; Granite for Software Development</b> (11 September 2025):
-            <i>Use Generative AI for Software Development</i> (<code>MDL-504</code>),
-            <i>IBM Granite Models for Software Development</i> (<code>MDL-567</code>),
-            <i>Code Generation and Optimization Using IBM Granite</i> — Completion (<code>MDL-566</code>) &amp;
-            <a href="https://www.credly.com/badges/ed1a754e-fa70-4f26-893e-c2a03f2c3ed5">Credly Badge</a>.
-          </div>
-        </section>
-
-        <div class="page-footer">
-          <span>Portfolio lengkap &amp; verifikasi sertifikat: <a href="https://tegosaputra.web.id">tegosaputra.web.id</a></span>
-          <span>Halaman 2 / 2</span>
-        </div>
-      </article>
-    </main>
-  </body>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">PENDIDIKAN</th>
+        <td>
+          <span class="date">2024 - Sekarang</span>
+          <h2>D3 Manajemen Informatika</h2>
+          <p><b>Politeknik Negeri Lampung</b></p>
+          <p>Jurusan Teknologi Informasi. Fokus pada pengembangan aplikasi web, basis data, dan rekayasa perangkat lunak melalui proyek praktis.</p>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">KETERAMPILAN</th>
+        <td>
+          <ul class="compact">
+            <li><b>Web:</b> HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, PHP, Python, REST API.</li>
+            <li><b>Data:</b> PostgreSQL, MySQL/MariaDB, Prisma ORM, Supabase, Cloudflare R2.</li>
+            <li><b>Mobile:</b> Flutter, Dart, Android.</li>
+            <li><b>AI:</b> Vercel AI SDK, Google Gemini, OpenAI API.</li>
+            <li><b>Pengujian &amp; deployment:</b> Playwright, Vitest, GitHub, Docker, Nginx, PM2, Vercel, Netlify.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">HAK CIPTA</th>
+        <td>
+          <ul class="compact">
+            <li><b>SMART ATTENDANCE:</b> Sistem Informasi Presensi Apel Mahasiswa dengan Validasi Lokasi GPS dan Dokumentasi Swafoto. Pencipta bersama; No. <b>001678309</b>. Permohonan EC002026256833, 3 Desember 2026.</li>
+            <li><b>Sistem Informasi Manajemen ORMAWA dan HMJ Berbasis Web dengan Arsitektur Multi-Tenant.</b> Pencipta bersama; No. <b>001584450</b>. Permohonan 3 November 2026.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">SERTIFIKAT</th>
+        <td>
+          <ul class="compact">
+            <li><a href="https://academy.openai.com/public/certificate/qcvcdqayjl">AI Foundations</a> - OpenAI Academy, 30 Juni 2026.</li>
+            <li>ICGSTM 2026, Certificate of Participation - INTI International University, 22 Juli 2026.</li>
+            <li>IBM SkillsBuild, 28 September 2026: Unleashing the Power of AI Agents; Classifying Data Using IBM Granite; Getting Started with Data (Completion &amp; <a href="https://www.credly.com/badges/a615b74a-2a9a-4fd3-8d44-5b2d5f6acf0f">Credly Badge</a>).</li>
+            <li>IBM SkillsBuild, 11 September 2025: Use Generative AI for Software Development; IBM Granite Models for Software Development; Code Generation and Optimization Using IBM Granite (Completion &amp; <a href="https://www.credly.com/badges/ed1a754e-fa70-4f26-893e-c2a03f2c3ed5">Credly Badge</a>).</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </article>
+</main>
+</body>
 </html>
