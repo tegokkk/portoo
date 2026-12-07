@@ -87,5 +87,11 @@ Teknologi: Next.js, React, CSS Modules, Lenis
 - **HKI — Sistem Informasi Manajemen ORMAWA dan HMJ Berbasis Web dengan Arsitektur Multi-Tenant** — Kementerian Hukum RI | Pencipta bersama · Permohonan 3 November 2026 · No. Pencatatan `001584450`.
 - **AI Foundations** — OpenAI Academy | 30 Juni 2026 · ID: `qcvcdqayjl` ([Verifikasi](https://academy.openai.com/public/certificate/qcvcdqayjl)).
 - **ICGSTM 2026 — Certificate of Participation** — INTI International University | 22 Juli 2026.
-- **IBM SkillsBuild — Data & AI Agents (28 September 2026):** *Unleashing the Power of AI Agents* (`ALM-COURSE_3825456`), *Classifying Data Using IBM Granite* (`ALM-COURSE_4058910`), *Getting Started with Data* — Completion (`PLAN-14F2691E3A32`) & [Credly Badge](https://www.credly.com/badges/a615b74a-2a9a-4fd3-8d44-5b2d5f6acf0f).
-- **IBM SkillsBuild — Generative AI & Granite for Software Development (11 September 2025):** *Use Generative AI for Software Development* (`MDL-504`), *IBM Granite Models for Software Development* (`MDL-567`), *Code Generation and Optimization Using IBM Granite* — Completion (`MDL-566`) & [Credly Badge](https://www.credly.com/badges/ed1a754e-fa70-4f26-893e-c2a03f2c3ed5).
+- **Unleashing the Power of AI Agents** — IBM SkillsBuild | 28 September 2026 · ID: `ALM-COURSE_3825456`.
+- **Classifying Data Using IBM Granite** — IBM SkillsBuild | 28 September 2026 · ID: `ALM-COURSE_4058910`.
+- **Getting Started with Data — Certificate of Completion** — IBM SkillsBuild | 28 September 2026 · ID: `PLAN-14F2691E3A32`.
+- **Getting Started with Data — Credly Badge** — IBM SkillsBuild | 28 September 2026 · [Verifikasi](https://www.credly.com/badges/a615b74a-2a9a-4fd3-8d44-5b2d5f6acf0f).
+- **Use Generative AI for Software Development** — IBM SkillsBuild | 11 September 2025 · ID: `MDL-504`.
+- **IBM Granite Models for Software Development** — IBM SkillsBuild | 11 September 2025 · ID: `MDL-567`.
+- **Code Generation and Optimization Using IBM Granite — Certificate of Completion** — IBM SkillsBuild | 11 September 2025 · ID: `MDL-566`.
+- **Code Generation and Optimization Using IBM Granite — Credly Badge** — IBM SkillsBuild | 11 September 2025 · [Verifikasi](https://www.credly.com/badges/ed1a754e-fa70-4f26-893e-c2a03f2c3ed5).

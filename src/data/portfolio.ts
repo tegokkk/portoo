@@ -23,7 +23,7 @@ const profile: Profile = {
   tagline:
     "Membangun aplikasi web full-stack dari rancangan antarmuka, logika API, hingga skema database. Fokus pada kode yang terstruktur, kinerja ringan, dan pengalaman pengguna yang nyaman.",
   photo: "/assets/profile-tego.jpeg",
-  cv: "/assets/tego-saputra-cv.pdf?v=20261207-team-template-v2",
+  cv: "/assets/tego-saputra-cv.pdf?v=20261207-team-template-v3",
   formspreeEndpoint: formEndpoint,
 }
 

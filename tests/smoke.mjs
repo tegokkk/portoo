@@ -111,7 +111,7 @@ try {
   const card=page.locator('.lanyard-card')
   await card.focus(); await page.keyboard.press('Space'); assert.equal(await card.getAttribute('aria-pressed'),'true')
   const cv=page.getByRole('button',{name:'Preview CV',exact:true})
-  await cv.click(); assert.equal(await page.locator('.cv-frame').getAttribute('src'),'/assets/tego-saputra-cv.pdf?v=20261207-team-template-v2'); await closeDialog(page,cv)
+  await cv.click(); assert.equal(await page.locator('.cv-frame').getAttribute('src'),'/assets/tego-saputra-cv.pdf?v=20261207-team-template-v3'); await closeDialog(page,cv)
 
   await section(page,'certificates')
   const gallery=page.locator('[data-slot="picture-rail-gallery"]')
